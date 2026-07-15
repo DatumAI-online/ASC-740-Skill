@@ -1,0 +1,2 @@
+Item,Value,Classification (User-Provided Fact/Calculated Amount/Management Estimate/Tax-Law Input/Accounting-Policy Conclusion/Unverified Assumption/Reviewer Adjustment),Basis/Source,Requires Confirmation (Y/N),Source Document,Preparer,Reviewer,Status,Open Item
+Federal statutory rate,21%,Tax-Law Input,IRC Section 11 (illustrative - confirm current law),Y,User-provided,Preparer A,Reviewer B,Draft,Confirm rate for applicable period

@@ -1,0 +1,2 @@
+Entity/Jurisdiction,Pretax Book Income,Permanent Differences,Temporary Differences,Tax-Only Adjustments,Estimated Taxable Income,Enacted Rate,Gross Current Tax,Credits/True-ups,Current Tax Expense/Benefit,Source Document,Preparer,Reviewer,Status,Open Item
+Example Corp US Inc.,9750000,20000,-500000,0,9270000,21%,1946700,-50000,1896700,Calc per calculation-methodology.md,Preparer A,Reviewer B,Draft,Confirm state rate

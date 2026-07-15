@@ -1,0 +1,4 @@
+Item Description,Entity,Permanent or Temporary,Book Amount,Tax Amount,Adjustment Amount,Notes
+Meals - 50% nondeductible,Apex Fictional Manufacturing Inc.,Permanent,60000,30000,30000,FICTIONAL
+Fixed asset tax depreciation in excess of book,Apex Fictional Manufacturing Inc.,Temporary,0,0,-1200000,FICTIONAL - correct sign: tax depreciation exceeds book so this REDUCES taxable income (deferred tax liability)
+Warranty reserve - book accrual not yet deductible for tax,Apex Fictional Manufacturing Inc.,Temporary,500000,0,500000,"INTENTIONAL ERROR: sign shown here is WRONG. A book accrual not yet deductible for tax should INCREASE taxable income (positive adjustment is correct in form; the planted error is elsewhere, in the deferred tax inventory sign - see expected-review-findings.md item 2)"

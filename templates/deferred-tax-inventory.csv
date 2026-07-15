@@ -1,0 +1,2 @@
+Account/Item,Entity/Jurisdiction,Book Carrying Amount,Tax Basis,Temporary Difference,Taxable or Deductible,Character,Expected Reversal Period,Enacted Rate at Reversal,Gross DTA/(DTL),Source Document,Preparer,Reviewer,Status,Open Item
+Fixed assets - tax depreciation,Example Corp US Inc.,5000000,3500000,1500000,Taxable,Ordinary,2026-2032,21%,-315000,Fixed asset ledger,Preparer A,Reviewer B,Draft,

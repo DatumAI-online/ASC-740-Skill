@@ -1,0 +1,17 @@
+{
+  "_label": "FICTIONAL TRAINING DATA. NOT TAX ADVICE. NOT BASED ON AN ACTUAL TAXPAYER.",
+  "entity_name": "Apex Fictional Manufacturing, Inc.",
+  "entity_type": "C-corporation, calendar-year, public business entity (fictional)",
+  "period_end": "2026-12-31",
+  "reporting_type": "Annual",
+  "tax_paying_components": [
+    {"entity": "Apex Fictional Manufacturing, Inc.", "jurisdiction": "US Federal", "in_return_group": "Apex Federal Consolidated Group"},
+    {"entity": "Apex Fictional Distribution, LLC", "jurisdiction": "US Federal (disregarded entity)", "in_return_group": "Apex Federal Consolidated Group"}
+  ],
+  "illustrative_rates": {
+    "note": "These rates are ILLUSTRATIVE ASSUMPTIONS for this fictional example only. They are not a representation of current law and must be independently confirmed for any real engagement.",
+    "federal_statutory_rate": 0.21,
+    "state_blended_rate_illustrative": 0.05
+  },
+  "intentional_issues_present": true
+}

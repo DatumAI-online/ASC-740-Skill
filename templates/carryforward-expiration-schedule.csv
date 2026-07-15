@@ -1,0 +1,2 @@
+Jurisdiction,Tax-Paying Component,Type (NOL/Credit/Capital Loss),Character,Origin Year,Original Amount,Amount Used,Remaining Amount,Expiration Year,Applicable Limitation,Enacted Rate,Related DTA,Valuation Allowance Conclusion,Source Document,Preparer,Reviewer,Status,Open Item
+Federal,Example Corp US Inc.,NOL,Ordinary,2021,2000000,500000,1500000,Indefinite (post-2017),80% taxable income limitation,21%,315000,No VA - more likely than not realizable,Return + carryforward tracker,Preparer A,Reviewer B,Draft,
